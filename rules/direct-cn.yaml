@@ -28,10 +28,13 @@ payload:
   - DOMAIN-SUFFIX,bdstatic.com
   - DOMAIN-SUFFIX,baidupcs.com
   - DOMAIN-SUFFIX,baidubce.com
+  - DOMAIN-SUFFIX,bcebos.com
   - DOMAIN-SUFFIX,qq.com
   - DOMAIN-SUFFIX,qpic.cn
   - DOMAIN-SUFFIX,qlogo.cn
   - DOMAIN-SUFFIX,gtimg.cn
+  - DOMAIN-SUFFIX,gtimg.com
+  - DOMAIN-SUFFIX,idqqimg.com
   - DOMAIN-SUFFIX,qqmail.com
   - DOMAIN-SUFFIX,tencent.com
   - DOMAIN-SUFFIX,tencentcloudapi.com
@@ -40,6 +43,9 @@ payload:
   - DOMAIN-SUFFIX,weixin.com
   - DOMAIN-SUFFIX,weixin.qq.com
   - DOMAIN-SUFFIX,wechat.com
+  - DOMAIN-SUFFIX,weixinbridge.com
+  - DOMAIN-SUFFIX,rumt-zh.com
+  - DOMAIN-SUFFIX,rtxapp.com
   - DOMAIN-SUFFIX,taobao.com
   - DOMAIN-SUFFIX,tmall.com
   - DOMAIN-SUFFIX,alipay.com
@@ -52,6 +58,7 @@ payload:
   - DOMAIN-SUFFIX,alibaba.com
   - DOMAIN-SUFFIX,1688.com
   - DOMAIN-SUFFIX,amap.com
+  - DOMAIN-SUFFIX,autonavi.com
   - DOMAIN-SUFFIX,jd.com
   - DOMAIN-SUFFIX,jdcloud.com
   - DOMAIN-SUFFIX,360buyimg.com
@@ -74,7 +81,12 @@ payload:
   - DOMAIN-SUFFIX,snssdk.com
   - DOMAIN-SUFFIX,volces.com
   - DOMAIN-SUFFIX,volcengine.com
+  - DOMAIN-SUFFIX,doubao.com
+  - DOMAIN-SUFFIX,ibytedapm.com
+  - DOMAIN-SUFFIX,bytescm.com
+  - DOMAIN-SUFFIX,zijieapi.com
   - DOMAIN-SUFFIX,feishu.cn
+  - DOMAIN-SUFFIX,feishucdn.com
   - DOMAIN-SUFFIX,larksuite.com
   - DOMAIN-SUFFIX,larkoffice.com
   - DOMAIN-SUFFIX,dingtalk.com
@@ -91,8 +103,13 @@ payload:
   - DOMAIN-SUFFIX,zte.com.cn
   - DOMAIN-SUFFIX,163.com
   - DOMAIN-SUFFIX,126.net
+  - DOMAIN-SUFFIX,126.com
+  - DOMAIN-SUFFIX,127.net
+  - DOMAIN-SUFFIX,yeah.net
+  - DOMAIN-SUFFIX,163yun.com
   - DOMAIN-SUFFIX,netease.com
   - DOMAIN-SUFFIX,youdao.com
+  - DOMAIN-SUFFIX,ydstatic.com
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,hdslb.com
   - DOMAIN-SUFFIX,biligame.com
